@@ -5,7 +5,7 @@ P	187	Techonor
 M	251	1	23	37	1494	1	0
 T	251	1	0	66	76	104
 P	251	JKYawing
-M	379	0	29	74	1504	6	0
+M	379	0	30	74	1504	6	0
 T	379	6	3	30	28	104
 P	379	sinonome_minato
 P	827	keitti

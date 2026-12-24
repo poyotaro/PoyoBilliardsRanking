@@ -1,4 +1,4 @@
-v1	1798115330
+v1	1798117129
 S	3	34	int mint
 S	3	21	ぽよたろう
 S	3	144	まぁさ_maAsa
@@ -21,3 +21,12 @@ S	1	1941	w1ntr_
 S	1	1943	w1ntr_
 S	1	1945	w1ntr_
 S	1	1948	w1ntr_
+S	1	1949	w1ntr_
+S	1	1950	w1ntr_
+S	1	1951	w1ntr_
+S	1	1952	w1ntr_
+S	1	1953	w1ntr_
+S	1	1954	w1ntr_
+S	1	1956	w1ntr_
+S	1	1957	w1ntr_
+S	1	1959	w1ntr_
